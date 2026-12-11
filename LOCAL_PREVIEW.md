@@ -4,7 +4,7 @@ Double-click `Start Preview.command`, then open http://127.0.0.1:8000/team.html 
 
 Alternatively, run `python3 preview.py` from this folder.
 
-Edit the HTML pages or `static/css/style.css`, save, and refresh the browser to see changes immediately.
+Edit the HTML pages or `static/css/style.css`, save, and refresh the browser to see changes immediately. Your profile is at http://127.0.0.1:8000/malcolm_ho.html.
 
 The existing Bootstrap, jQuery, and Popper versions are stored in `static/vendor`, so the pages can load offline. Links to external websites still require internet access.
 
